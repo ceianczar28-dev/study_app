@@ -1,3 +1,4 @@
+import React from 'react';
 import { Link } from 'react-router-dom';
 import { getStats, getCards } from '../db/indexedDB';
 import { Clock, CheckSquare, BarChart3 } from 'lucide-react';

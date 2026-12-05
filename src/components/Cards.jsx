@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Plus, Trash2, Sparkles } from 'lucide-react';
 import { addCards, deleteCard, clearCards, getCards } from '../db/indexedDB';
 import { useNavigate } from 'react-router-dom';

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import { getCards, getStats, updateStats } from '../db/indexedDB';
 import { Play, RotateCcw, Check, X, Clock } from 'lucide-react';
 
